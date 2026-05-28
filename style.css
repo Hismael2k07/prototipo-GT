@@ -1,0 +1,275 @@
+/* style.css */
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body{
+  background:rgb(0, 122, 204);
+  color: white;
+}
+
+/* HEADER */
+
+header{
+  background: #d62828;
+  color: white;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 20px 8%;
+}
+
+.logo h1{
+  font-size: 28px;
+}
+
+nav{
+  display: flex;
+  gap: 25px;
+}
+
+nav a{
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+.catalogo{
+  background-color: #111;
+}
+
+nav a:hover{
+  opacity: 0.9;
+}
+
+/* HERO */
+
+.hero{
+  height: 80vh;
+
+  background:
+  linear-gradient(rgba(0,0,0,0.5),
+  rgba(0,0,0,0.5)),
+  url('https://notiserrasc.com.br/wp-content/uploads/2023/12/20231202_094017-1024x577.jpg');
+
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  align-items: center;
+
+  padding: 0 8%;
+}
+
+.hero-text{
+  color: white;
+  max-width: 550px;
+}
+
+.hero-text h2{
+  font-size: 55px;
+  margin-bottom: 20px;
+}
+
+.hero-text p{
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.hero-text button{
+  padding: 14px 28px;
+  border: none;
+  background: #d62828;
+  color: white;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hero-text button:hover{
+  background: #b91c1c;
+}
+
+/* PROMOÇÕES */
+
+.titulo{
+background-color: red;
+width: 450;
+height: 50;
+border: none;
+border-radius: 10px;
+text-align: center;
+}
+.promocoes{
+  padding: 80px 8%;
+}
+
+.promocoes h2{
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 38px;
+}
+
+.cards{
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card{
+  background: white;
+  width: 320px;
+  border-radius: 15px;
+  overflow: hidden;
+
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+
+  transition: 0.3s;
+}
+
+.card:hover{
+  transform: translateY(-8px);
+}
+
+.card img{
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+}
+
+.card h3{
+  padding: 15px;
+  color: black;
+}
+
+.preco{
+  color: #d62828;
+  font-size: 24px;
+  font-weight: bold;
+  padding: 0 15px 15px;
+}
+
+.card button{
+  margin: 0 15px 20px;
+  padding: 12px 20px;
+
+  border: none;
+  background: #d62828;
+  color: white;
+
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.card button:hover{
+  background: #b91c1c;
+}
+
+/* SOBRE */
+
+.sobre{
+  background: white;
+  padding: 80px 8%;
+}
+
+.sobre-text{
+  max-width: 7000px;
+color: black;
+border-radius: 10px;
+}
+
+
+.sobre h2{
+  font-size: 38px;
+  margin-bottom: 20px;
+}
+
+.sobre p{
+  margin-bottom: 10px;
+  line-height: 2.0;
+}
+
+/* CONTATO */
+
+.contato{
+  padding: 80px 8%;
+}
+
+.contato h2{
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 38px;
+}
+
+form{
+  max-width: 600px;
+  margin: auto;
+
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+input,
+textarea{
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+textarea{
+  height: 150px;
+  resize: none;
+}
+
+form button{
+  padding: 15px;
+  border: none;
+  background: #d62828;
+  color: white;
+  font-size: 16px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+form button:hover{
+  background: #b91c1c;
+}
+
+/* FOOTER */
+
+footer{
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+/* RESPONSIVO */
+
+@media(max-width: 900px){
+
+  header{
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .hero-text h2{
+    font-size: 40px;
+  }
+
+  nav{
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+}
